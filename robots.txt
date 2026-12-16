@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://daps-solutions.com/sitemap.xml

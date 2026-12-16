@@ -1,0 +1,4 @@
+Contact: mailto:dealbaemilio@daps-solutions.com
+Expires: 2027-12-16T00:00:00.000Z
+Preferred-Languages: en, es, de, hu
+Canonical: https://daps-solutions.com/.well-known/security.txt
