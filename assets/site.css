@@ -109,3 +109,6 @@ section{padding:88px 0}
 .sc-keys{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin-top:14px}
 .sc-keys span{display:grid;place-items:center;height:38px;border-radius:8px;background:rgba(244,239,226,.14);font-weight:600}
 .contact-section{padding-top:0}
+.contact-people{display:flex;flex-wrap:wrap;gap:12px}
+.contact-people .btn span{display:flex;flex-direction:column;line-height:1.25}
+.contact-people .btn small{font-weight:500;font-size:.82rem;opacity:.8}
