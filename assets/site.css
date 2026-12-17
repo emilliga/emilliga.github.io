@@ -112,3 +112,20 @@ section{padding:88px 0}
 .contact-people{display:flex;flex-wrap:wrap;gap:12px}
 .contact-people .btn span{display:flex;flex-direction:column;line-height:1.25}
 .contact-people .btn small{font-weight:500;font-size:.82rem;opacity:.8}
+
+/* mission */
+.mission-section{background:var(--cream)}
+.mission blockquote{margin:0;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:var(--radius);padding:24px 26px}
+.mission blockquote p{margin:0}
+.mission-lead{margin-bottom:20px!important}
+.mission-lead p{font-size:clamp(1.15rem,2.2vw,1.45rem);line-height:1.5;letter-spacing:-.01em;color:var(--teal-deep)}
+.mission-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.mission-grid p{color:var(--ink-soft)}
+
+/* people */
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.person{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.person h3{margin:0;font-size:1.2rem}
+.person .role{margin:2px 0 14px;color:var(--teal);font-weight:650;font-size:.92rem;text-transform:uppercase;letter-spacing:.08em}
+.person p{color:var(--ink-soft)}
+.person p:last-child{margin-bottom:0}
