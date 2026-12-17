@@ -141,3 +141,9 @@ section{padding:88px 0}
 @media (max-width:600px){.mission-lead p{padding-right:0;padding-bottom:28px}}
 .person-link{margin-top:14px}
 .person-link a{font-weight:600}
+
+/* Egyptian accents: the Eye of Horus and the owl, as drawn on AMK's keyboard (see README) */
+.glyph-accent{height:.8em;width:auto;margin-right:.35em;vertical-align:-.02em;opacity:.8}
+.glyph-footer{position:relative;display:grid;place-items:center}
+.glyph-footer .glyph-divider{width:100%}
+.glyph-footer img{position:absolute;background:var(--paper);padding:0 14px;box-sizing:content-box;height:30px;width:auto;opacity:.6}
