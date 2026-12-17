@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="44" viewBox="0 0 288 44">
+<!-- Decorative band in the style of Maya bar-and-dot numerals inside rounded glyph-block frames. Drawn for DAPS; ornament only, not text. -->
+<rect x="2" y="2" width="40" height="40" rx="11" fill="none" stroke="#c9a24c" stroke-width="1.2"/>
+<rect x="6" y="6" width="32" height="32" rx="8" fill="none" stroke="#c9a24c" stroke-width="1" stroke-opacity=".45"/>
+<circle cx="22.0" cy="22.0" r="1.9" fill="#c9a24c"/>
+<rect x="50" y="2" width="40" height="40" rx="11" fill="none" stroke="#c9a24c" stroke-width="1.2"/>
+<rect x="54" y="6" width="32" height="32" rx="8" fill="none" stroke="#c9a24c" stroke-width="1" stroke-opacity=".45"/>
+<circle cx="67.2" cy="19.0" r="1.9" fill="#c9a24c"/>
+<circle cx="72.8" cy="19.0" r="1.9" fill="#c9a24c"/>
+<rect x="59" y="23.4" width="22" height="3.2" rx="1.6" fill="#c9a24c"/>
+<rect x="98" y="2" width="40" height="40" rx="11" fill="none" stroke="#c9a24c" stroke-width="1.2"/>
+<rect x="102" y="6" width="32" height="32" rx="8" fill="none" stroke="#c9a24c" stroke-width="1" stroke-opacity=".45"/>
+<circle cx="112.4" cy="16.0" r="1.9" fill="#c9a24c"/>
+<circle cx="118.0" cy="16.0" r="1.9" fill="#c9a24c"/>
+<circle cx="123.6" cy="16.0" r="1.9" fill="#c9a24c"/>
+<rect x="107" y="20.4" width="22" height="3.2" rx="1.6" fill="#c9a24c"/>
+<rect x="107" y="26.4" width="22" height="3.2" rx="1.6" fill="#c9a24c"/>
+<rect x="146" y="2" width="40" height="40" rx="11" fill="none" stroke="#c9a24c" stroke-width="1.2"/>
+<rect x="150" y="6" width="32" height="32" rx="8" fill="none" stroke="#c9a24c" stroke-width="1" stroke-opacity=".45"/>
+<circle cx="157.6" cy="22.0" r="1.9" fill="#c9a24c"/>
+<circle cx="163.2" cy="22.0" r="1.9" fill="#c9a24c"/>
+<circle cx="168.8" cy="22.0" r="1.9" fill="#c9a24c"/>
+<circle cx="174.4" cy="22.0" r="1.9" fill="#c9a24c"/>
+<rect x="194" y="2" width="40" height="40" rx="11" fill="none" stroke="#c9a24c" stroke-width="1.2"/>
+<rect x="198" y="6" width="32" height="32" rx="8" fill="none" stroke="#c9a24c" stroke-width="1" stroke-opacity=".45"/>
+<circle cx="208.4" cy="13.0" r="1.9" fill="#c9a24c"/>
+<circle cx="214.0" cy="13.0" r="1.9" fill="#c9a24c"/>
+<circle cx="219.6" cy="13.0" r="1.9" fill="#c9a24c"/>
+<rect x="203" y="17.4" width="22" height="3.2" rx="1.6" fill="#c9a24c"/>
+<rect x="203" y="23.4" width="22" height="3.2" rx="1.6" fill="#c9a24c"/>
+<rect x="203" y="29.4" width="22" height="3.2" rx="1.6" fill="#c9a24c"/>
+<rect x="242" y="2" width="40" height="40" rx="11" fill="none" stroke="#c9a24c" stroke-width="1.2"/>
+<rect x="246" y="6" width="32" height="32" rx="8" fill="none" stroke="#c9a24c" stroke-width="1" stroke-opacity=".45"/>
+<circle cx="253.6" cy="19.0" r="1.9" fill="#c9a24c"/>
+<circle cx="259.2" cy="19.0" r="1.9" fill="#c9a24c"/>
+<circle cx="264.8" cy="19.0" r="1.9" fill="#c9a24c"/>
+<circle cx="270.4" cy="19.0" r="1.9" fill="#c9a24c"/>
+<rect x="251" y="23.4" width="22" height="3.2" rx="1.6" fill="#c9a24c"/>
+</svg>

@@ -129,3 +129,15 @@ section{padding:88px 0}
 .person .role{margin:2px 0 14px;color:var(--teal);font-weight:650;font-size:.92rem;text-transform:uppercase;letter-spacing:.08em}
 .person p{color:var(--ink-soft)}
 .person p:last-child{margin-bottom:0}
+
+/* decorative glyph band: Maya-style bar-and-dot motifs, ornament only (see README) */
+.glyph-divider{height:44px;background:url(/assets/glyph-band.svg) center/auto 22px repeat-x;opacity:.55}
+.mission-section+.glyph-divider,.glyph-divider+.mission-section{margin-top:0}
+.glyph-divider{background-color:var(--cream)}
+.glyph-divider-soft{background-color:transparent;opacity:.3}
+.mission-lead{position:relative;overflow:hidden}
+.mission-lead::after{content:"";position:absolute;right:18px;bottom:14px;width:96px;height:22px;background:url(/assets/glyph-band.svg) left/auto 22px no-repeat;opacity:.35}
+.mission-lead p{padding-right:110px}
+@media (max-width:600px){.mission-lead p{padding-right:0;padding-bottom:28px}}
+.person-link{margin-top:14px}
+.person-link a{font-weight:600}
